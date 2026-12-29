@@ -1,1 +1,1 @@
-# agora-chess-vlub
+# agora-chess-club
