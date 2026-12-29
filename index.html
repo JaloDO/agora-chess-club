@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Ágora | Club de Ajedrez</title>
+  <meta name="description" content="Descubre Ágora, un club de ajedrez para disfrutar de la competición, la cultura y la comunidad ajedrecística.">
+  <meta name="theme-color" content="#304f70">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="index.html" aria-label="Ágora, inicio">
+      <img src="https://javierdepascual.github.io/propuestas/p/agora-f437/img/logo.svg"
+           alt="" width="48" height="48">
+      <span>ÁGORA</span>
+    </a>
+
+    <button class="menu-toggle"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="#club">El club</a>
+      <a href="#torneos">Torneos</a>
+      <a href="#actividades">Actividades</a>
+      <a href="#noticias">Noticias</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto" class="nav-cta">Contacto</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- PORTADA -->
+
+  <section class="hero">
+    <div class="container hero-grid">
+
+      <div class="hero-content">
+        <span class="eyebrow">CLUB DE AJEDREZ · CÁCERES</span>
+
+        <h1>
+          Mucho más que
+          <span>un movimiento.</span>
+        </h1>
+
+        <p>
+          Un lugar donde compartir la pasión por el ajedrez,
+          competir, aprender de cada partida y construir comunidad.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#club" class="button button-primary">Conócenos</a>
+          <a href="#torneos" class="button button-outline">Próximos torneos</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://javierdepascual.github.io/propuestas/p/agora-f437/img/plaza.webp"
+          alt="Ilustración original de la plaza de Ágora"
+          width="900"
+          height="700"
+          fetchpriority="high">
+        <span class="image-caption">EL AJEDREZ COMO PUNTO DE ENCUENTRO</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- INTRODUCCIÓN -->
+
+  <section class="intro section" id="club">
+    <div class="container intro-grid">
+
+      <div>
+        <span class="eyebrow">NUESTRA IDENTIDAD</span>
+        <h2>Un club para vivir el ajedrez.</h2>
+      </div>
+
+      <div class="intro-text">
+        <p>
+          Ágora es un espacio de encuentro para quienes disfrutan
+          del ajedrez y de todo lo que sucede alrededor del tablero.
+        </p>
+        <p>
+          Nos une la competición, el compañerismo, el pensamiento
+          estratégico y la pasión por este juego.
+        </p>
+        <a href="pages/club.html" class="text-link">Descubrir el club →</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- TORNEOS -->
+
+  <section class="section tournaments" id="torneos">
+    <div class="container">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">COMPETICIÓN</span>
+          <h2>El próximo movimiento.</h2>
+        </div>
+        <a href="pages/torneos.html" class="text-link">Todos los torneos →</a>
+      </div>
+
+      <div class="tournament-grid">
+
+        <article class="tournament-card">
+          <div class="tournament-art">
+            <img
+              src="https://javierdepascual.github.io/propuestas/p/agora-f437/img/med-atenea.webp"
+              alt="Ilustración de Atenea"
+              loading="lazy"
+              width="500"
+              height="400">
+          </div>
+          <div class="tournament-info">
+            <span class="eyebrow">PRÓXIMAMENTE</span>
+            <h3>Torneo Atenea</h3>
+            <p>Encuentro competitivo del Club Ágora.</p>
+            <a href="pages/torneos.html" class="text-link">Más información →</a>
+          </div>
+        </article>
+
+        <article class="tournament-card">
+          <div class="tournament-art">
+            <img
+              src="https://javierdepascual.github.io/propuestas/p/agora-f437/img/med-ares.webp"
+              alt="Ilustración de Ares"
+              loading="lazy"
+              width="500"
+              height="400">
+          </div>
+          <div class="tournament-info">
+            <span class="eyebrow">PRÓXIMAMENTE</span>
+            <h3>Torneo Ares</h3>
+            <p>Una nueva cita para los aficionados al ajedrez.</p>
+            <a href="pages/torneos.html" class="text-link">Más información →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="notice">
+        Las fechas, bases e inscripciones se publicarán cuando
+        cada torneo esté confirmado.
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- ACTIVIDADES -->
+
+  <section class="section activities" id="actividades">
+    <div class="container">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">VIDA DEL CLUB</span>
+          <h2>El ajedrez también sucede fuera del tablero.</h2>
+        </div>
+      </div>
+
+      <div class="activity-grid">
+
+        <article class="activity-item">
+          <span class="activity-number">01</span>
+          <h3>Encuentros</h3>
+          <p>Partidas amistosas y espacios para compartir afición.</p>
+        </article>
+
+        <article class="activity-item">
+          <span class="activity-number">02</span>
+          <h3>Competiciones</h3>
+          <p>Participación en torneos y encuentros ajedrecísticos.</p>
+        </article>
+
+        <article class="activity-item">
+          <span class="activity-number">03</span>
+          <h3>Comunidad</h3>
+          <p>Un punto de encuentro para disfrutar del ajedrez.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- NOTICIAS -->
+
+  <section class="section news" id="noticias">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">ACTUALIDAD</span>
+          <h2>Desde el club.</h2>
+        </div>
+        <a href="pages/noticias.html" class="text-link">Todas las noticias →</a>
+      </div>
+
+      <article class="news-feature">
+        <div>
+          <span class="eyebrow">ÁGORA · ACTUALIDAD</span>
+          <h3>La vida del club, movimiento a movimiento.</h3>
+          <p>
+            Aquí encontrarás novedades, resultados, crónicas
+            y noticias de nuestra comunidad.
+          </p>
+          <a href="pages/noticias.html" class="text-link">Ver actualidad →</a>
+        </div>
+        <div class="news-decoration" aria-hidden="true">♞</div>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- GALERÍA -->
+
+  <section class="section gallery" id="galeria">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">EN IMÁGENES</span>
+          <h2>Momentos de Ágora.</h2>
+        </div>
+        <a href="pages/galeria.html" class="text-link">Ver galería →</a>
+      </div>
+
+      <div class="gallery-grid">
+        <img
+          src="https://javierdepascual.github.io/propuestas/p/agora-f437/img/plaza.webp"
+          alt="Ilustración de Ágora"
+          loading="lazy"
+          width="600"
+          height="450">
+
+        <img
+          src="https://javierdepascual.github.io/propuestas/p/agora-f437/img/med-atenea.webp"
+          alt="Ilustración de Atenea"
+          loading="lazy"
+          width="600"
+          height="450">
+
+        <img
+          src="https://javierdepascual.github.io/propuestas/p/agora-f437/img/med-ares.webp"
+          alt="Ilustración de Ares"
+          loading="lazy"
+          width="600"
+          height="450">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACTO -->
+
+  <section class="section contact" id="contacto">
+    <div class="container contact-grid">
+
+      <div>
+        <span class="eyebrow">NOS ENCONTRAMOS</span>
+        <h2>Tu próxima partida puede empezar aquí.</h2>
+        <p>
+          ¿Quieres conocer el club, participar en un torneo
+          o ponerte en contacto con nosotros?
+        </p>
+      </div>
+
+      <div class="contact-panel">
+        <h3>Club de Ajedrez Ágora</h3>
+        <p>Cáceres, Extremadura</p>
+        <p>Escríbenos para solicitar información.</p>
+        <a href="pages/contacto.html" class="button button-primary">
+          Contactar con el club
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <a href="index.html" class="footer-brand">ÁGORA</a>
+
+    <p>Club de Ajedrez · Cáceres</p>
+
+    <div class="footer-links">
+      <a href="pages/contacto.html">Contacto</a>
+      <a href="pages/privacidad.html">Privacidad</a>
+      <a href="pages/aviso-legal.html">Aviso legal</a>
+    </div>
+
+    <small>© <span id="current-year">2026</span> Club de Ajedrez Ágora</small>
+
+  </div>
+</footer>
+
+</body>
+</html>
